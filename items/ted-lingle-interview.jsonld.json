@@ -34,7 +34,6 @@
   "schema:image": {
     "@id": "@base:/ted-lingle-interview.jpg"
   },
-  "schema:creator": "Ted Lingle",
   "schema:contributor": [
     "Audrey Russek",
     "William Ristenpart"
