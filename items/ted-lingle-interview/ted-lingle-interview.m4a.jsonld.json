@@ -1,0 +1,20 @@
+{
+  "@context": {
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "schema": "http://schema.org/",
+    "fedora": "http://fedora.info/definitions/v4/repository#",
+    "webac": "http://www.w3.org/ns/auth/acl#",
+    "acl": "http://www.w3.org/ns/auth/acl#",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore#"
+  },
+  "@id": "",
+  "@type": [
+    "schema:AudioObject",
+    "schema:MediaObject",
+    "schema:CreativeWork"
+  ],
+  "schema:name": "Interview with Ted Lingle",
+  "ebucore:filename": "ted-lingle-interview.m4a",
+  "ebucore:hasMimeType": "audio/mp4"
+}

@@ -1,0 +1,47 @@
+{
+  "@context": {
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "schema": "http://schema.org/",
+    "fedora": "http://fedora.info/definitions/v4/repository#",
+    "webac": "http://www.w3.org/ns/auth/acl#",
+    "acl": "http://www.w3.org/ns/auth/acl#",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore#"
+  },
+  "@id": "",
+  "@type": [
+    "schema:Collection"
+  ],
+  "schema:name": "Interview with Ted Lingle",
+  "schema:description": "Ted R. Lingle is one of the leaders of the specialty coffee movement. After graduating with a B.S. from the U.S. Military Academy, he served four years active duty in the U.S. military before joining his family’s business, Lingle Bros. Coffee, which his grandfather founded in 1920. At the Los Angeles-based coffee company, Lingle held the position of Vice President of Marketing, where he was responsible for creating quality standards for the company’s coffee products.\n\nAs one of the founders of the Specialty Coffee Association of America (SCAA), the world’s largest trade association for coffee, Lingle developed scientific-based methods and shared definitions for evaluating coffee, from grinding and brewing temperature to filtration and sensory analysis. He served as the SCAA’s executive director from 1991 to 2000, during which time he created the original Coffee Taster’s Flavor Wheel in 1995 to improve standards for coffee cupping and brewing evaluation. Lingle also wrote the book on coffee – multiple books on coffee, to be precise: The Coffee Cuppers Handbook (1986) and The Coffee Brewing Handbook (1996), as well as several other publications.\n\nLingle earned his MBA from Woodbury University and serves on the Board of Directors for the Coffee Development Group. His awards include the National Medal of Merit from the Federation of Coffee Growers of Colombia, the Coffee Quality Institute’s Founder’s Award, and the SCAA Lifetime Achievement Award.",
+  "schema:publisher": "UC Davis Library, Archives and Special Collections",
+  "schema:sdPublisher": "UC Davis Library, Archives and Special Collections",
+  "schema:inLanguage": "en",
+  "schema:about": [
+    {
+      "@id": "http://id.worldcat.org/fast/1047055"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/00866301"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/00866361"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/02040614"
+    }
+  ],
+  "schema:image": {
+    "@id": "@base:/ted-lingle-hero.jpg"
+  },
+  "ucdlib:hasLabel": {
+    "@id": "@base:/labels"
+  },
+  "schema:identifier": [
+    "O-043",
+    "ark:/87293/d3st7f76x"
+  ],
+  "schema:license": {
+    "@id": "http://rightsstatements.org/vocab/InC-NC/1.0/"
+  }
+}

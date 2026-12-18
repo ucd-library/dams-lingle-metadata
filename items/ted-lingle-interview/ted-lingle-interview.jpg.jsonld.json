@@ -1,0 +1,22 @@
+{
+  "@context": {
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "schema": "http://schema.org/",
+    "fedora": "http://fedora.info/definitions/v4/repository#",
+    "webac": "http://www.w3.org/ns/auth/acl#",
+    "acl": "http://www.w3.org/ns/auth/acl#",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore#"
+  },
+  "@id": "",
+  "@type": [
+    "schema:ImageObject",
+    "schema:MediaObject",
+    "schema:CreativeWork"
+  ],
+  "schema:name": "Interview thumbnail",
+  "ebucore:filename": "ted-lingle-interview.jpg",
+  "ebucore:hasMimeType": "image/jpeg",
+  "schema:alternativeHeadline": "Close-up of Ted Lingle smiling in a checked shirt and dark sweater.",
+  "schema:position": "1"
+}

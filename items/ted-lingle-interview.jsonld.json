@@ -1,0 +1,61 @@
+{
+  "@context": {
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "schema": "http://schema.org/",
+    "fedora": "http://fedora.info/definitions/v4/repository#",
+    "webac": "http://www.w3.org/ns/auth/acl#",
+    "acl": "http://www.w3.org/ns/auth/acl#",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore#"
+  },
+  "@id": "",
+  "@type": [
+    "schema:CreativeWork",
+    "schema:AudioObject",
+    "http://fedora.info/definitions/v4/repository#ArchivalGroup"
+  ],
+  "schema:name": "Interview with Ted Lingle",
+  "schema:sdPublisher": "UC Davis Library, Archives and Special Collections",
+  "schema:inLanguage": "en",
+  "schema:about": [
+    {
+      "@id": "http://id.worldcat.org/fast/1047055"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/00866301"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/00866361"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/02040614"
+    }
+  ],
+  "schema:image": {
+    "@id": "@base:/ted-lingle-interview.jpg"
+  },
+  "schema:creator": "Ted Lingle",
+  "schema:description": "Ted Lingle speaks with Audrey Russek and William Ristenpart about Lingle Bros. Coffee, the Specialty Coffee Association of America, and the development of standards for coffee cupping and brewing.",
+  "schema:contributor": [
+    "Audrey Russek",
+    "William Ristenpart"
+  ],
+  "schema:associatedMedia": [
+    {
+      "@id": "@base:/ted-lingle-interview.m4a"
+    },
+    {
+      "@id": "@base:/ted-lingle-transcript.pdf"
+    }
+  ],
+  "schema:transcript": {
+    "@id": "@base:/transcript/ted-lingle-transcript.txt"
+  },
+  "schema:identifier": [
+    "O-043",
+    "ark:/87293/d3p26qf23"
+  ],
+  "schema:license": {
+    "@id": "http://rightsstatements.org/vocab/InC-NC/1.0/"
+  }
+}
